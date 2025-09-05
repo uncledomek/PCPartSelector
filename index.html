@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>GPU Porovnávač</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">GPU Porovnání</a>
+            </nav>
+    </header>
+
+    <main>
+        <h1>GPU Porovnávač</h1>
+        <div id="loading-spinner" class="spinner-container">
+            <div class="spinner"></div>
+        </div>
+        <table id="gpu-table">
+            <thead>
+                <tr>
+        <th id="sort-model" data-sort-key="model">Model</th>
+        <th id="sort-performance" data-sort-key="performance">Výkon (skóre)</th>
+        <th id="sort-price" data-sort-key="price">Cena</th>
+        <th id="sort-value" data-sort-key="value">Poměr Cena/Výkon</th>
+    </tr>
+</thead>
+            <tbody id="gpu-table-body">
+                </tbody>
+        </table>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
