@@ -68,12 +68,12 @@ def scrape_alza_page(driver, model_name):
 app = Flask(__name__)
 CORS(app)
 gpus_to_track = [
-    # { "model": "NVIDIA RTX 5090", "performance": 152 },
-    # { "model": "NVIDIA RTX 5080", "performance": 100 },
-    # { "model": "AMD RX 7900 XTX", "performance": 88 },
-    # { "model": "NVIDIA RTX 5070 Ti", "performance": 87 },
-    # { "model": "AMD RX 9070 XT", "performance": 83 },
-    # { "model": "AMD RX 7900 XT", "performance": 76 },
+    { "model": "NVIDIA RTX 5090", "performance": 152 },
+    { "model": "NVIDIA RTX 5080", "performance": 100 },
+    { "model": "AMD RX 7900 XTX", "performance": 88 },
+    { "model": "NVIDIA RTX 5070 Ti", "performance": 87 },
+    { "model": "AMD RX 9070 XT", "performance": 83 },
+    { "model": "AMD RX 7900 XT", "performance": 76 },
     { "model": "AMD RX 9070", "performance": 75 },
     { "model": "NVIDIA RTX 5070", "performance": 68 }
 ]
